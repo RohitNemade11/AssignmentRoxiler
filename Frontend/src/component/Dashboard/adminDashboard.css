@@ -1,0 +1,83 @@
+.admin-dashboard {
+  min-height: 100vh;
+  background-color: #f5f5f5;
+
+  display: flex;
+  flex-direction: column;
+}
+
+.admin-nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2rem;
+  background-color: #fff;
+background: #0F2027;  /* fallback for old browsers */
+background: -webkit-linear-gradient(to right, #2C5364, #203A43, #0F2027);  /* Chrome 10-25, Safari 5.1-6 */
+background: linear-gradient(to right, #2C5364, #203A43, #0F2027); /* W3C, IE 10+/ Edge, Firefox 16+, Chrome 26+, Opera 12+, Safari 7+ */
+color: white;
+border-bottom: 1px solid #ddd;
+}
+
+.admin-nav button {
+  margin-left: 1rem;
+  padding: 0.5rem 1rem;
+  border-radius: 4px;
+  border: none;
+  background-color: #dc3545;
+  color: white;
+  cursor: pointer;
+}
+
+.admin-main {
+  height: 89.5vh;
+  display: flex;
+  flex-direction: row;
+}
+
+.admin-controls {
+  background-color: rgb(245, 239, 239);
+  padding: 2rem;
+  border-radius: 8px;
+  width: 20%;
+  display: flex;
+  gap: 1rem;
+  flex-direction: column;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+.adminmaindashboard
+{
+    padding: 16px;
+    width: 80%;
+    background-image: url('../../assets/background.jpg');
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+    background-size: cover;
+    font-size: 24px;
+    font-weight: bold;
+}
+.admin-controls button {
+  margin-bottom: 1rem;
+  padding: 0.75rem;
+  border-radius: 4px;
+  border: none;
+  background-color: #007bff;
+  color: white;
+  cursor: pointer;
+  text-align: left;
+  margin-bottom: 20px;
+}   
+#first
+{
+    margin-top: 20px;
+}
+.admin-controls button {
+  /* ...existing styles... */
+  transition: all 0.3s ease;
+}
+
+.admin-controls button.active {
+  background-color: #4CAF50;
+  color: white;
+}
+

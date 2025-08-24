@@ -1,0 +1,79 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Roboto', sans-serif;
+}
+
+.dashboard-containerheader {
+    background: linear-gradient(to right, #2C5364, #203A43, #0F2027);
+    color: white;
+    width: 100vw;
+    height: 40px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    line-height: 40px;
+    gap: 25%;
+}
+
+.dashboard-containerheader p {
+    margin-left: 16px;
+}
+
+.dashboard-containerheader button {
+    margin-left: 40px;
+    margin-top: 4px;
+    background-color: red;
+    color: white;
+    margin-right: 0px;
+    height: 30px;
+    cursor: pointer;
+    border-radius: 6px;
+    border: none;
+    padding: 0 12px;
+}
+
+
+.dashboard-wrapper {
+    display: flex;
+    flex-direction: column;
+}
+
+
+.dashboard-bottom {
+    width: 100vw;
+    min-height: 93.5vh;
+    background-color: #f4f4f4;
+    color: #333;
+    border-top: 2px solid #ccc;
+    display: flex;
+    flex-direction: column;
+}
+.dashboard-bottom h3
+{
+    margin-top: 20px;
+    text-align: center;
+}
+.dashboard-bottom .ddatadisplay
+{
+    width: 100%;
+    height:80vh;
+    /* border: 1px solid #000; */
+    display: flex;
+    flex-direction: row;
+}
+.datadisplay .menu
+{
+    width:20%;
+    height: 100%;
+    background-color: rgb(10, 9, 29);
+    border: 1px solid #000;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+.datadisplay .dash
+{
+    width: 80%;
+}
+

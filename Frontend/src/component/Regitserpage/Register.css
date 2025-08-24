@@ -1,0 +1,25 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Roboto', sans-serif;
+}
+
+.register-container {
+  background-color: rgb(224, 214, 214);
+  width: 100vw;
+  height: 100vh;
+  display: flex;             
+  align-items: center;       
+  justify-content: center;    
+}
+
+.register-form {
+  max-width: 480px;
+  width: 100%;
+  padding: 32px 24px;
+  border: 1px solid #ddd;
+  border-radius: 12px;
+  background-color: white;
+  box-shadow: 0 4px 24px rgba(0,0,0,0.08);
+}
